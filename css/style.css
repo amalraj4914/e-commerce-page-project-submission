@@ -1,0 +1,467 @@
+
+/* 1. BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf9f6;
+    color: #333;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 2. ANNOUNCEMENT BAR */
+
+.announcement {
+    background-color: #25241f;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+}
+
+/* 3. HEADER */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #b67b50;
+}
+
+.navigation {
+    display: flex;
+    gap: 25px;
+}
+
+.navigation a {
+    font-size: 14px;
+}
+
+.header-actions {
+    display: flex;
+    gap: 15px;
+    font-size: 13px;
+}
+
+/* 4. HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 50px 5%;
+}
+
+.hero-content {
+    width: 50%;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    width: 50%;
+    height: 400px;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #25241f;
+    color: white;
+    padding: 14px 22px;
+    font-size: 13px;
+}
+
+/* 5. SECTION SETTINGS */
+
+.section {
+    padding: 60px 5%;
+}
+
+.section-title {
+    margin-bottom: 30px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    margin-top: 10px;
+}
+
+/* 6. CATEGORY SECTION */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+}
+
+.category-content {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+}
+
+.category-content h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+/* 7. PRODUCT SECTION */
+
+.products {
+    background-color: #f1efeb;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    background-color: white;
+}
+
+.product-image {
+    height: 250px;
+    position: relative;
+}
+
+.tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: white;
+    padding: 7px;
+    font-size: 10px;
+}
+
+.product-details {
+    padding: 15px;
+}
+
+.product-details p {
+    font-size: 11px;
+    color: gray;
+}
+
+.product-details h3 {
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.product-details span {
+    font-weight: bold;
+}
+
+/* 8. PROMOTIONAL BANNER */
+
+.offer {
+    display: flex;
+    align-items: center;
+    background-color: #34352e;
+    color: white;
+    margin: 60px 5%;
+}
+
+.offer-content {
+    width: 50%;
+    padding: 40px;
+}
+
+.offer-content h2 {
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+.offer-content p {
+    margin-bottom: 20px;
+}
+
+.offer-image {
+    width: 50%;
+    height: 350px;
+}
+
+.light-button {
+    display: inline-block;
+    background-color: white;
+    color: black;
+    padding: 12px 20px;
+}
+
+/* 9. BRAND STORY */
+
+.story {
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+}
+
+.story h2 {
+    font-size: 40px;
+    margin: 20px 0;
+}
+
+.story p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* 10. NEWSLETTER */
+
+.newsletter {
+    background-color: #eae6de;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.newsletter h2 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.newsletter form {
+    display: flex;
+    max-width: 450px;
+    margin: 25px auto;
+}
+
+.newsletter input {
+    width: 70%;
+    padding: 14px;
+    border: 1px solid gray;
+}
+
+.newsletter button {
+    width: 30%;
+    background-color: #25241f;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* 11. FOOTER */
+
+.footer {
+    background-color: #25241f;
+    color: white;
+    padding: 50px 5% 20px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.footer-top h4 {
+    margin-bottom: 15px;
+}
+
+.footer-top a:not(.logo) {
+    display: block;
+    color: #ccc;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.footer-bottom {
+    border-top: 1px solid gray;
+    margin-top: 35px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+/* 12. HOVER EFFECTS */
+
+a:hover {
+    color: #b67b50;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.main-button:hover {
+    background-color: #b67b50;
+}
+
+.product-card {
+    transition: 0.3s;
+}
+
+/* 13. TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .product-image {
+        height: 220px;
+    }
+
+    .footer-top {
+        flex-wrap: wrap;
+    }
+}
+
+/* 14. MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navigation {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .navigation a {
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 35px 5%;
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-image {
+        height: 280px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        height: 250px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .product-image {
+        height: 170px;
+    }
+
+    .product-details h3 {
+        font-size: 12px;
+    }
+
+    .offer {
+        flex-direction: column;
+    }
+
+    .offer-content,
+    .offer-image {
+        width: 100%;
+    }
+
+    .offer-content {
+        padding: 30px 20px;
+    }
+
+    .offer-content h2 {
+        font-size: 30px;
+    }
+
+    .offer-image {
+        height: 250px;
+    }
+
+    .story h2 {
+        font-size: 30px;
+    }
+
+    .newsletter h2 {
+        font-size: 24px;
+    }
+
+    .newsletter form {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .newsletter input,
+    .newsletter button {
+        width: 100%;
+        min-height: 45px;
+    }
+
+    .footer-top {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
